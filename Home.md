@@ -5,3 +5,5 @@ Welcome to the test-guru wiki!
 ![ER-Diagram](https://www.dropbox.com/s/cfcv8k0q00rjpov/Untitled%20Diagram.png?dl=0)
 
 [link-d](https://www.dropbox.com/s/cfcv8k0q00rjpov/Untitled%20Diagram.png?dl=0)
+
+![ER-Diagram-img](http://xo.f.mf-image.ru/d/eyJ0IjoiMjAxOC0xMC0zMVQwOToxMjozMS45MjM2NTg2WiIsInRtIjoxNSwiYmQiOjEsImZkIjo1NDkzMzI1LCJyZiI6bnVsbCwic2wiOjAsImZuIjpudWxsLCJyIjoiaHR0cHM6Ly9teS1maWxlcy5ydS83cG5uMzciLCJsIjpudWxsfQ,,.BEB83CC501AB301737C2E2E65079CA6B./Untitled%20Diagram.png)
