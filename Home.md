@@ -4,4 +4,4 @@ Welcome to the test-guru wiki!
 
 ![ER-Diagram](https://www.dropbox.com/s/cfcv8k0q00rjpov/Untitled%20Diagram.png?dl=0)
 
-[https://www.dropbox.com/s/cfcv8k0q00rjpov/Untitled%20Diagram.png?dl=0](link-d)
+[link-d](https://www.dropbox.com/s/cfcv8k0q00rjpov/Untitled%20Diagram.png?dl=0)
